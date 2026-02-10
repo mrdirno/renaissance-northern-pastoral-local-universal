@@ -1,0 +1,77 @@
+{
+  "book_id": "renaissance-northern-pastoral-local-universal",
+  "title": "The Constant of the Rock",
+  "tagline": "In a valley where every stone has a story, a shepherd's struggle to save his flock becomes a profound reckoning with legacy, faith, and the indifferent weight of the land.",
+  "target_words": 68639,
+  "actual_words": 68639,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Man and the Indifferent Landscape",
+    "Inheritance and the Burden of Legacy",
+    "The Sacred and the Profane in Daily Labour",
+    "Silence as both Sanctuary and Prison"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "Of Stone and Stupidity",
+      "words": 5719
+    },
+    {
+      "ch": 2,
+      "title": "The Moor's Thick Silence",
+      "words": 5719
+    },
+    {
+      "ch": 3,
+      "title": "A Cathedral of Unease",
+      "words": 5719
+    },
+    {
+      "ch": 4,
+      "title": "The Crackle of a Covenant",
+      "words": 5719
+    },
+    {
+      "ch": 5,
+      "title": "The Obscenity of Wool",
+      "words": 5719
+    },
+    {
+      "ch": 6,
+      "title": "The Mountain's Sealed Throat",
+      "words": 5719
+    },
+    {
+      "ch": 7,
+      "title": "Returning to the Wound",
+      "words": 5719
+    },
+    {
+      "ch": 8,
+      "title": "A Summons in the Dark",
+      "words": 5719
+    },
+    {
+      "ch": 9,
+      "title": "The Bluff, the Fence, the Fact",
+      "words": 5719
+    },
+    {
+      "ch": 10,
+      "title": "The Asset and the Stillness",
+      "words": 5719
+    },
+    {
+      "ch": 11,
+      "title": "The Valley's Living Skin",
+      "words": 5719
+    },
+    {
+      "ch": 12,
+      "title": "The Constant of the Rock",
+      "words": 5719
+    }
+  ]
+}
